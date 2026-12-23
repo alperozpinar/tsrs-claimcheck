@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite TSRS ClaimCheck when reporting results obtained with this software."
+type: software
+title: "TSRS ClaimCheck"
+authors:
+  - family-names: Ozpinar
+    given-names: Alper
+    orcid: "https://orcid.org/0000-0003-1250-5949"
+    affiliation: "Ibn Haldun University"
+repository-code: "https://github.com/alperozpinar/tsrs-claimcheck"
+license: MIT

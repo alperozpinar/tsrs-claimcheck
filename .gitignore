@@ -1,0 +1,21 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.DS_Store
+.env*
+*.pdf
+*.zip
+*.log
+local/
+
+# Keep local report extracts outside the examples.
+*.json
+*.jsonl
+*.csv
+*.xlsx
+*.docx
+*.pem
+*.key
+!examples/report.json
+!examples/expected.json
+!data/table3_grouped.csv

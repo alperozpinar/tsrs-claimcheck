@@ -1,0 +1,41 @@
+{
+  "claims": [
+    {
+      "id": "D",
+      "document": "Example",
+      "page": 3,
+      "verdict": "contradicted",
+      "reason": "K3: değişim: hesaplanan -%9, beyan edilen -%16 (yuvarlamayla açıklanamaz)",
+      "rules": {
+        "K1": {
+          "status": "consistent",
+          "detail": {
+            "figures": [
+              "A",
+              "B"
+            ]
+          }
+        },
+        "K3": {
+          "status": "inconsistent",
+          "detail": {
+            "base": 100,
+            "current": 91,
+            "recomputed_pct": -9.0,
+            "stated_pct": -16
+          }
+        }
+      }
+    }
+  ],
+  "scope3": {
+    "total_only": true,
+    "categories": {
+      "açıklandı": 0,
+      "açıklanmadı-gerekçeli": 0,
+      "açıklanmadı-gerekçesiz": 12,
+      "muafiyet": 0,
+      "toplamda-kırılımsız": 3
+    }
+  }
+}

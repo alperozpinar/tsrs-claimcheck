@@ -1,0 +1,158 @@
+{
+  "figures": [
+    {
+      "id": "A",
+      "label": "Scope 1",
+      "value": 100,
+      "unit": "tCO2e",
+      "scopes": [
+        "S1"
+      ],
+      "year": 2024,
+      "boundary": "group",
+      "source": {
+        "doc": "Example",
+        "page": 4
+      }
+    },
+    {
+      "id": "B",
+      "label": "Scope 1",
+      "value": 91,
+      "unit": "tCO2e",
+      "scopes": [
+        "S1"
+      ],
+      "year": 2025,
+      "boundary": "group",
+      "source": {
+        "doc": "Example",
+        "page": 4
+      }
+    },
+    {
+      "id": "C",
+      "label": "Scope 3",
+      "value": 240,
+      "unit": "tCO2e",
+      "scopes": [
+        "S3"
+      ],
+      "year": 2025,
+      "boundary": "group",
+      "source": {
+        "doc": "Example",
+        "page": 7
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "D",
+      "kind": "change",
+      "unit": "tCO2e",
+      "scopes": [
+        "S1"
+      ],
+      "text": "Absolute Scope 1 emissions in tCO2e fell by 16%.",
+      "base": "A",
+      "current": "B",
+      "stated_pct": -16,
+      "stated_precision": 1,
+      "source": {
+        "doc": "Example",
+        "page": 3
+      }
+    }
+  ],
+  "inventory": {
+    "doc": "Example",
+    "company": "Example",
+    "year": 2025,
+    "sector": "nonfinancial",
+    "reliefs": [],
+    "targets": [],
+    "kap": {
+      "notification_id": "",
+      "entity_statement_present": false
+    },
+    "scope3": {
+      "categories": [
+        {
+          "category": 1,
+          "status": "blank_or_dash",
+          "page": 7,
+          "quote": "Category 1 | -"
+        },
+        {
+          "category": 2,
+          "status": "blank_or_dash",
+          "page": 7,
+          "quote": "Category 2 | -"
+        },
+        {
+          "category": 3,
+          "status": "blank_or_dash",
+          "page": 7,
+          "quote": "Category 3 | -"
+        },
+        {
+          "category": 4,
+          "status": "not_mentioned"
+        },
+        {
+          "category": 5,
+          "status": "not_mentioned"
+        },
+        {
+          "category": 6,
+          "status": "not_mentioned"
+        },
+        {
+          "category": 7,
+          "status": "not_mentioned"
+        },
+        {
+          "category": 8,
+          "status": "not_mentioned"
+        },
+        {
+          "category": 9,
+          "status": "not_mentioned"
+        },
+        {
+          "category": 10,
+          "status": "not_mentioned"
+        },
+        {
+          "category": 11,
+          "status": "not_mentioned"
+        },
+        {
+          "category": 12,
+          "status": "not_mentioned"
+        },
+        {
+          "category": 13,
+          "status": "not_mentioned"
+        },
+        {
+          "category": 14,
+          "status": "not_mentioned"
+        },
+        {
+          "category": 15,
+          "status": "not_mentioned"
+        }
+      ],
+      "total_only": {
+        "figure_ids": [
+          "C"
+        ],
+        "page": 7,
+        "quote": "Scope 3 total for categories 1, 2 and 3 | 240 tCO2e",
+        "note": "The three rows give no separate figures."
+      }
+    }
+  }
+}
